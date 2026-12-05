@@ -25,6 +25,8 @@ replay_pid*
 
 .vscode
 .DS_Store
+*.pdf
+assignment.txt
 # Build output
 bin/
 out/
